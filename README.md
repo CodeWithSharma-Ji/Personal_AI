@@ -233,4 +233,4 @@ curl -X POST http://localhost:3000/api/chat \
 
 ## Contributing
 
-See [Contribution.md](Contribution.md) for guidelines on code standards, local development workflows, and submitting pull requests.
+See [Contribution.md](CONTRIBUTING.md) for guidelines on code standards, local development workflows, and submitting pull requests.
